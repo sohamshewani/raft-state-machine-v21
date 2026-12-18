@@ -1,0 +1,26 @@
+#include <raft.h>
+
+#include <iostream>
+
+namespace raft_state_machine {
+
+State get_state() {
+    return State::Follower;
+}
+
+void set_state(State state) {
+    // Implementation for setting state
+}
+
+enum class State {
+    Follower,
+    Candidate,
+    Leader
+};
+
+} // namespace raft_state_machine
+
+int main() {
+    std::cout << "Current state: " << raft_state_machine::get_state() << std::endl;
+    return 0;
+}

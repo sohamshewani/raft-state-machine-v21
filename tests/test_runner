@@ -1,0 +1,13 @@
+import unittest
+from raft_state_machine import RaftStateMachine
+
+class TestRaftStateMachine(unittest.TestCase):
+    def test_initial_state(self):
+        state_machine = RaftStateMachine()
+        self.assertEqual(state_machine.get_state(), 'follower')
+
+def main():
+    unittest.main()
+
+if __name__ == '__main__':
+    main()
